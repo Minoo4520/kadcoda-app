@@ -108,3 +108,16 @@ html {
     linear-gradient(90deg, #f7f7ff 1px, transparent 1px);
   background-size: 24px 24px;
 }
+
+#nprogress .bar {
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4) !important;
+
+  height: 3px !important;
+  box-shadow: 0 0 12px #8b5cf6;
+}
+
+#nprogress .peg {
+  box-shadow:
+    0 0 10px #8b5cf6,
+    0 0 5px #06b6d4 !important;
+}
