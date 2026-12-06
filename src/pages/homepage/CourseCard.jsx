@@ -99,7 +99,7 @@ export default function CourseCard({
                 )}
               </div>
 
-              <span className="text-left text-xs font-bold sm:text-right sm:text-[15px]">
+              <span className="text-primary-900 text-left text-xs font-bold sm:text-right sm:text-[15px]">
                 {course.price}
               </span>
             </div>

@@ -64,7 +64,13 @@ const PanelAdminCourses = lazyWithProgress(
 const PanelAdminCourseEdit = lazyWithProgress(
   () => import('../pages/panel-admin/courses/edit'),
 );
+const PanelAdminCourseStudents = lazyWithProgress(
+  () => import('../pages/panel-admin/courses/students/index'),
+);
 
+const PanelAdminCertificate = lazyWithProgress(
+  () => import('../pages/panel-admin/courses/certificate'),
+);
 const PanelAdminCourseCreate = lazyWithProgress(
   () => import('../pages/panel-admin/courses/new'),
 );
@@ -157,6 +163,15 @@ const router = createBrowserRouter([
               { path: 'support', element: <PanelAdminSupport /> },
               { path: 'finance', element: <PanelAdminFinance /> },
               { path: 'courses', element: <PanelAdminCourses /> },
+              {
+                path: 'courses/:courseId/students',
+                element: <PanelAdminCourseStudents />,
+              },
+
+              {
+                path: 'courses/:courseId/students/:studentId/certificate',
+                element: <PanelAdminCertificate />,
+              },
               { path: 'newCourse', element: <PanelAdminCourseCreate /> },
               { path: 'editCourse', element: <PanelAdminCourseEdit /> },
               { path: 'articles', element: <PanelAdminArticles /> },

@@ -67,7 +67,7 @@ export default function LearningTypes() {
                 دوره‌های آنلاین
               </h3>
 
-              <p className="sm:text-md mt-6 text-sm leading-24">
+              <p className="sm:text-md text-primary mt-6 text-sm leading-24">
                 مشاهده آموزش‌ها در هر زمان و هر مکان.
               </p>
             </div>
@@ -211,7 +211,7 @@ export default function LearningTypes() {
                 حضوری + آنلاین
               </h3>
 
-              <p className="sm:text-md mt-6 text-sm leading-24">
+              <p className="sm:text-md text-primary mt-6 text-sm leading-24">
                 دسترسی همزمان به کلاس و نسخه آنلاین دوره.
               </p>
             </div>
