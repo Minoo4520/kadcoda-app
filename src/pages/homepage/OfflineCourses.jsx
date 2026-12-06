@@ -78,7 +78,7 @@ export default function OfflineCourses() {
         </div>
 
         <div className="mt-32 flex w-full items-center justify-center">
-          <button className="shadow-primary-900/30 hover:bg-primary-900 hover:text-primary-50 cursor-pointer rounded-md px-10 py-12 text-sm shadow-xs transition duration-300">
+          <button className="shadow-primary-900/30 hover:bg-primary-900 text-primary-900 hover:text-primary-50 cursor-pointer rounded-md px-10 py-12 text-sm shadow-xs transition duration-300">
             مشاهده همه دوره ها
           </button>
         </div>
